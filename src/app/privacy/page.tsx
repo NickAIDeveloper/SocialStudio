@@ -5,7 +5,7 @@ export default function PrivacyPage() {
     <div className="min-h-screen bg-(--bg) text-(--muted)">
       <div className="mx-auto max-w-3xl px-6 py-20">
         <h1 className="text-3xl font-bold text-(--txt) mb-2">Privacy Policy</h1>
-        <p className="text-sm text-(--muted-2) mb-12">Last updated: April 10, 2026</p>
+        <p className="text-sm text-(--muted-2) mb-12">Last updated: December 13, 2026</p>
 
         <div className="prose prose-invert prose-sm prose-zinc max-w-none space-y-8 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-(--txt) [&_h2]:mt-10 [&_h2]:mb-4 [&_h3]:text-base [&_h3]:font-semibold [&_h3]:text-(--txt) [&_p]:leading-relaxed [&_ul]:space-y-2 [&_li]:text-(--muted)">
 
@@ -80,10 +80,13 @@ export default function PrivacyPage() {
           </p>
           <p>Your data may be shared with third-party services only as necessary to provide the Service:</p>
           <ul>
-            <li><strong className="text-(--txt)">Cerebras AI:</strong> Your brand information and content context are sent to generate captions. We do not send personal information.</li>
+            <li><strong className="text-(--txt)">Cerebras AI and Google Gemini:</strong> Your brand information, brand voice settings and content context are sent to one of these two AI services to write captions, hooks and other text. Which one is used can change from time to time. We do not send your account details (your name, email address or password).</li>
             <li><strong className="text-(--txt)">Buffer:</strong> Post content and scheduling information are sent when you schedule posts.</li>
             <li><strong className="text-(--txt)">Pixabay / Image Providers:</strong> Search queries are sent to find images. No personal data is shared.</li>
-            <li><strong className="text-(--txt)">Google Gemini:</strong> Image generation prompts are sent when using AI image generation. No personal data is shared.</li>
+            <li><strong className="text-(--txt)">Google Gemini (images):</strong> Image generation prompts are sent when you use AI image generation, using the Gemini key you connected. We do not add your account details to these prompts.</li>
+            <li><strong className="text-(--txt)">Meta (Facebook and Instagram):</strong> If you connect an Instagram or Facebook account, we keep the access token that Meta gives us (stored encrypted), along with the Instagram account ID, username, account type, name and profile picture. We use it to publish posts, read insights and run ads that you set up. You can disconnect at any time.</li>
+            <li><strong className="text-(--txt)">Resend:</strong> Your email address is sent to our email service when you ask for a password reset email.</li>
+            <li><strong className="text-(--txt)">Vercel Blob and GitHub:</strong> Images that go with your posts may be stored in Vercel Blob storage or in a public GitHub repository so that Buffer and Instagram can fetch them. Anyone with the link can see these images.</li>
             <li><strong className="text-(--txt)">Instagram:</strong> We access publicly available data. We do not use your Instagram login credentials.</li>
             <li><strong className="text-(--txt)">Neon (Database):</strong> Your data is stored in a PostgreSQL database hosted by Neon. Data is encrypted in transit.</li>
             <li><strong className="text-(--txt)">Vercel (Hosting):</strong> The Service is hosted on Vercel. Vercel may collect server logs and performance data.</li>
@@ -126,7 +129,7 @@ export default function PrivacyPage() {
 
           <h2>7. Cookies and Tracking</h2>
           <p>
-            We use essential cookies for authentication and session management. We do not use third-party advertising cookies or tracking pixels. We may use anonymous analytics to understand Service usage patterns.
+            We use essential cookies for authentication and session management. We do not use third-party advertising cookies or tracking pixels.
           </p>
 
           <h2>8. Children&apos;s Privacy</h2>
@@ -161,6 +164,18 @@ export default function PrivacyPage() {
             We comply with the Australian Privacy Principles (APPs) under the Privacy Act 1988 (Cth). We collect personal information only for purposes directly related to providing the Service. You may access and correct your personal information by contacting us.
           </p>
 
+          <h2>12.1 Automated decisions</h2>
+          <p>
+            The Service uses computer programs to make some choices for you. None of them decides anything about your legal rights, your access to credit, work or housing, or a government benefit. The ones that matter are:
+          </p>
+          <ul>
+            <li><strong className="text-(--txt)">Autopilot:</strong> If you switch Autopilot on for a brand, the Service writes posts on the schedule you choose, using AI and the brand information you gave us. By default it saves them as drafts for you to review. If you choose the automatic mode, it schedules them straight to Buffer without you reading each one first. You can switch Autopilot off at any time.</li>
+            <li><strong className="text-(--txt)">Quality check on drafts:</strong> The Service scores its own drafts and may hold back or replace a draft it rates as weak.</li>
+          </ul>
+          <p>
+            If you want a person to look at anything the Service did for you, or to correct it, contact privacy@goviraleza.com.
+          </p>
+
           <h2>13. Changes to This Policy</h2>
           <p>
             We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. Your continued use of the Service after changes constitutes acceptance of the updated policy. We encourage you to review this policy periodically.
@@ -168,7 +183,7 @@ export default function PrivacyPage() {
 
           <h2>14. Data Breach Notification</h2>
           <p>
-            In the event of a data breach that may affect your personal information, we will notify affected users within 72 hours of becoming aware of the breach, as required by applicable law. Notification will be sent to the email address associated with your account.
+            In the event of a data breach that may affect your personal information, we will assess it promptly. If it is likely to cause serious harm, we will tell the people affected as soon as we reasonably can, by email to the address on your account, and we will tell the Office of the Australian Information Commissioner and any other regulator where the law requires it. Our notice will say what happened, what information was involved and what you can do.
           </p>
 
           <h2>15. Contact</h2>
